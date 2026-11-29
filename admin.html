@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haatloom | Curated Branded Apparel</title>
+  <meta name="description" content="Original branded clothing across Dhaka City. Single piece retail & bulk orders available.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a class="logo" href="#">haat<span>loom</span></a>
+    <div class="nav-links">
+      <a href="#how">How It Works</a>
+      <a href="#shop">New Drop</a>
+    </div>
+    <button class="cart-btn" id="openCart" aria-label="Open bag">
+      <span>Bag</span>
+      <b id="cnt">0</b>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow rv">DHAKA CITY EXPRESS DELIVERY · RETAIL &amp; BULK</div>
+      <h1>
+        <span class="line-wrap"><em style="--i:0">Authentic</em></span>
+        <span class="line-wrap"><em style="--i:1">brands,</em></span><br>
+        <span class="line-wrap"><em style="--i:2">honest</em></span>
+        <span class="line-wrap"><em style="--i:3" class="accent-text">prices.</em></span>
+      </h1>
+      <p class="hero-sub">Hand-picked, genuine export &amp; thrift branded garments. Order a single piece for yourself or stock up for your store—delivered across Dhaka City.</p>
+      
+      <div class="hero-actions">
+        <a class="cta-primary" href="#shop">Shop This Week’s Drop</a>
+        <div class="price-pill">
+          <span>Starting at</span>
+          <strong id="tagPrice">৳350</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Brand Marquee -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track" id="mq"></div>
+  </div>
+
+  <!-- Catalog Section -->
+  <section id="shop" class="section">
+    <div class="section-head rv">
+      <span class="section-tag">CURATED ARCHIVE</span>
+      <h2>This week’s drop</h2>
+      <p class="msg">One-of-one pieces inspected for quality. Click any item to view full details.</p>
+    </div>
+    
+    <div class="filters rv" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="section section-alt">
+    <div class="section-head rv">
+      <span class="section-tag">SIMPLE PROCESS</span>
+      <h2>Order in three easy steps.</h2>
+    </div>
+    <div class="steps">
+      <div class="step-card rv" style="--d:0s">
+        <span class="step-num">01</span>
+        <h3>Select your pieces</h3>
+        <p>Every item is verified for fabric quality and authenticity. What you see in the full-frame photo is exact.</p>
+      </div>
+      <div class="step-card rv" style="--d:0.08s">
+        <span class="step-num">02</span>
+        <h3>No minimum barrier</h3>
+        <p>Order just 1 piece for personal wear or mix multiple items—checkout unlocks right away.</p>
+      </div>
+      <div class="step-card rv" style="--d:0.16s">
+        <span class="step-num">03</span>
+        <h3>Dhaka City delivery</h3>
+        <p>Quick phone confirmation and fast Cash on Delivery or bKash doorstep drop anywhere in Dhaka City.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="logo">haat<span>loom</span></div>
+      <p class="msg">Curated original branded apparel · Delivering across Dhaka City.</p>
+    </div>
+    <div class="footer-contact" id="contact"></div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Product details"></div>
+
+  <!-- Floating Bottom Bar -->
+  <div class="bar2" id="bar2">
+    <div class="t">
+      <span id="barTxt"></span>
+      <small id="barSub"></small>
+    </div>
+    <button id="barBtn">View Bag</button>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" id="ov"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping bag">
+    <div class="dh">
+      <h3>Your Bag</h3>
+      <button class="chip" id="closeCart">Continue Shopping</button>
+    </div>
+    <p class="msg" id="dMsg"></p>
+    <div id="lines"></div>
+    <div id="co"></div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

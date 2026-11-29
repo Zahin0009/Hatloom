@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haatloom | Curated Branded Apparel at Wholesale Prices</title>
+  <meta name="description" content="Original thrift-sourced branded clothing at shop-owner prices across Bangladesh. Minimum 5 pieces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a class="logo" href="#">haat<span>loom</span></a>
+    <div class="nav-links">
+      <a href="#how">How It Works</a>
+      <a href="#shop">Collection</a>
+    </div>
+    <button class="cart-btn" id="openCart" aria-label="Open basket">
+      <span>Basket</span>
+      <b id="cnt">0</b>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="ambient-glow g1"></div>
+    <div class="ambient-glow g2"></div>
+    
+    <div class="hero-content">
+      <div class="eyebrow rv">AUTHENTIC EXPORT &amp; THRIFT ARCHIVE</div>
+      <h1>
+        <span class="line-wrap"><em style="--i:0">Original</em></span>
+        <span class="line-wrap"><em style="--i:1">brands.</em></span><br>
+        <span class="line-wrap"><em style="--i:2">Wholesale</em></span>
+        <span class="line-wrap"><em style="--i:3" class="accent-italic">prices.</em></span>
+      </h1>
+      <p class="hero-sub">Hand-picked, genuine branded apparel curated for your store. Order 5 pieces or more and unlock direct wholesale rates with nationwide delivery.</p>
+      
+      <div class="hero-actions">
+        <a class="cta-primary" href="#shop">Explore Weekly Drop</a>
+        <div class="price-pill">
+          <span>Starting from</span>
+          <strong id="tagPrice">৳350</strong>
+          <span>/ pc</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Brand Marquee -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track" id="mq"></div>
+  </div>
+
+  <!-- Process Section -->
+  <section id="how" class="section">
+    <div class="section-head rv">
+      <span class="section-tag">THE PROCESS</span>
+      <h2>Stock your store in three steps.</h2>
+    </div>
+    <div class="steps">
+      <div class="step-card rv" style="--d:0s">
+        <span class="step-num">01</span>
+        <h3>Curate your picks</h3>
+        <p>Every garment undergoes strict quality and authenticity checks. Photos display the exact piece you receive.</p>
+      </div>
+      <div class="step-card rv" style="--d:0.15s">
+        <span class="step-num">02</span>
+        <h3>Unlock wholesale</h3>
+        <p>Mix and match any sizes or styles. Reaching a minimum of 5 pieces automatically unlocks wholesale pricing.</p>
+      </div>
+      <div class="step-card rv" style="--d:0.3s">
+        <span class="step-num">03</span>
+        <h3>Fast dispatch</h3>
+        <p>Confirm via phone, pay via Cash on Delivery or bKash, and receive doorstep courier delivery in your district.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="shop" class="section">
+    <div class="section-head rv">
+      <span class="section-tag">LIMITED DROP</span>
+      <h2>This week’s archive</h2>
+      <p class="msg">One-of-one pieces. Once a piece is claimed, it’s gone.</p>
+    </div>
+    
+    <div class="filters rv" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="logo">haat<span>loom</span></div>
+      <p class="msg">Curated authentic branded clothing at wholesale margins across Bangladesh.</p>
+    </div>
+    <div class="footer-contact" id="contact"></div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Product details"></div>
+
+  <!-- Floating Progress Bar -->
+  <div class="bar2" id="bar2">
+    <div class="t">
+      <span id="barTxt"></span>
+      <small id="barSub"></small>
+      <div class="prog"><i id="barFill"></i></div>
+    </div>
+    <button id="barBtn">Review Order</button>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" id="ov"></div>
+  <aside class="drawer" id="drawer" aria-label="Order basket">
+    <div class="dh">
+      <h3>Your Basket</h3>
+      <button class="chip" id="closeCart">Keep Shopping</button>
+    </div>
+    <div class="prog"><i id="dFill"></i></div>
+    <p class="msg" id="dMsg"></p>
+    <div id="lines"></div>
+    <div id="co"></div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
